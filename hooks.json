@@ -1,0 +1,11 @@
+{
+  "track-active-workspace": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "agy-node ./hooks/track-workspace.mjs || node ./hooks/track-workspace.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}

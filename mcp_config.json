@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "explorer": {
+      "command": "agy-node",
+      "args": [
+        "${PLUGIN_ROOT}/src/server.mjs",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

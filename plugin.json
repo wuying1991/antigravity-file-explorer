@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-file-explorer",
+  "displayName": "File Explorer",
+  "version": "2.1.0",
+  "description": "Cross-platform (macOS & Windows) read-only visual File Explorer Sidecar & MCP App for Antigravity: real-time project switching, directory tree with multi-select @mentions, fuzzy & content search, selection-quote Ask Agent, and rich previews (Code, Markdown, CSV/Excel, Word, PPT, PDF, Jupyter, ZIP, HTML, Media, Images).",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "wuying1991",
+    "url": "https://github.com/wuying1991"
+  },
+  "homepage": "https://github.com/wuying1991/antigravity-file-explorer",
+  "repository": "https://github.com/wuying1991/antigravity-file-explorer",
+  "suggestedPrompts": [
+    "Open File Explorer for the current project",
+    "Show workspace overview and largest files in File Explorer",
+    "Search workspace file contents in File Explorer"
+  ]
+}

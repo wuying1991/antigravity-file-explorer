@@ -1,0 +1,20 @@
+{
+  "command": "agy-node",
+  "args": [
+    "../../src/sidecar-server.mjs"
+  ],
+  "restart_policy": "always",
+  "display_name": "File Explorer",
+  "description": "Cross-platform interactive project File Explorer with real-time workspace sync, fuzzy/content search, and rich multi-format previews.",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "Files",
+    "views": [
+      {
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "path": "/",
+        "title": "Files"
+      }
+    ]
+  }
+}

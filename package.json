@@ -1,0 +1,22 @@
+{
+  "name": "antigravity-file-explorer",
+  "version": "2.1.0",
+  "description": "Cross-platform (macOS / Windows / Linux) read-only visual File Explorer Sidecar + MCP plugin for Google Antigravity.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/explorer.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "highlight.js": "^11.12.0",
+    "jszip": "^3.10.2",
+    "mammoth": "^1.13.1",
+    "zod": "^4.2.0"
+  }
+}

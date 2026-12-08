@@ -1,9 +1,34 @@
 {
   "name": "antigravity-file-explorer",
   "version": "2.1.0",
-  "description": "Cross-platform (macOS / Windows / Linux) read-only visual File Explorer Sidecar + MCP plugin for Google Antigravity.",
+  "description": "Cross-platform (macOS / Windows / Linux) read-only visual File Explorer Sidecar & MCP App plugin for Google Antigravity.",
   "type": "module",
   "license": "MIT",
+  "author": {
+    "name": "wuying1991",
+    "url": "https://github.com/wuying1991"
+  },
+  "homepage": "https://github.com/wuying1991/antigravity-file-explorer#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wuying1991/antigravity-file-explorer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wuying1991/antigravity-file-explorer/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "google-antigravity",
+    "mcp",
+    "mcp-app",
+    "sidecar",
+    "file-explorer",
+    "file-tree",
+    "cross-platform",
+    "macos",
+    "windows"
+  ],
   "engines": {
     "node": ">=20.0.0"
   },
@@ -14,9 +39,9 @@
   "dependencies": {
     "@modelcontextprotocol/ext-apps": "^2.0.4",
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "highlight.js": "^11.12.0",
-    "jszip": "^3.10.2",
-    "mammoth": "^1.13.1",
+    "highlight.js": "^11.11.1",
+    "jszip": "^3.10.1",
+    "mammoth": "^1.12.0",
     "zod": "^4.2.0"
   }
 }
